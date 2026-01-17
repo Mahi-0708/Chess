@@ -1,0 +1,16 @@
+.sidebar {
+  width: 200px;
+  background: #2b1f1f;
+  color: white;
+  padding-top: 20px;
+}
+
+.side-item {
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.side-item:hover {
+  background: #3a2a2a;
+}

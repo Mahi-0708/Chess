@@ -1,0 +1,103 @@
+/* =============================== */
+/* PLAY OFFLINE (FRIEND) FORM */
+/* =============================== */
+
+.controls-container h3 {
+  color: #2f3b2f;
+  margin-bottom: 14px;
+}
+
+.controls-container h4 {
+  margin: 14px 0 8px;
+  font-size: 14px;
+  color: #4a5d3f;
+  font-weight: 600;
+}
+
+/* =============================== */
+/* INPUT FIELDS */
+/* =============================== */
+.controls-container input[type="text"],
+.controls-container input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #b8c7a5;
+  background: #f8fbf4;
+  font-size: 14px;
+  color: #2e2e2e;
+  outline: none;
+}
+
+.controls-container input:focus {
+  border-color: #7a9b57;
+  box-shadow: 0 0 0 2px rgba(122, 155, 87, 0.2);
+}
+
+/* =============================== */
+/* RADIO BUTTON GROUP */
+/* =============================== */
+.controls-container label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #2f3b2f;
+  cursor: pointer;
+}
+
+/* Hide default radio */
+.controls-container input[type="radio"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #7a9b57;
+  position: relative;
+  cursor: pointer;
+}
+
+/* Checked radio */
+.controls-container input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 8px;
+  height: 8px;
+  background: #7a9b57;
+  border-radius: 50%;
+}
+
+/* =============================== */
+/* START GAME BUTTON */
+/* =============================== */
+.control-btn.primary {
+  background: linear-gradient(
+    to right,
+    #7a9b57,
+    #6a8f4e
+  );
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.control-btn.primary:disabled {
+  background: #c6d3b9;
+  cursor: not-allowed;
+}
+
+/* =============================== */
+/* BACK BUTTON */
+/* =============================== */
+.back-btn {
+  background: #ffffff;
+  border: 1px solid #b8c7a5;
+  color: #2f3b2f;
+}
+
+.back-btn:hover {
+  background: #edf3e6;
+}

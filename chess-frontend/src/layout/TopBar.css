@@ -1,0 +1,18 @@
+.topbar {
+  height: 60px;
+  background: #2b1f1f;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.user {
+  font-size: 15px;
+}

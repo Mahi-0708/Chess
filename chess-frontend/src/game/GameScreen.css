@@ -1,0 +1,204 @@
+/* =============================== */
+/* MAIN GAME LAYOUT */
+/* =============================== */
+.game-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 60px);
+  gap: 60px;
+  padding: 30px;
+  background: #e9efe3; /* light board-style background */
+}
+
+/* =============================== */
+/* BOARD CONTAINER */
+/* =============================== */
+.board-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =============================== */
+/* PLAYER HEADER (WHITE / BLACK) */
+/* =============================== */
+.player-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(
+    to right,
+    #f6f1e7,
+    #dfe6d4
+  );
+  color: #333;
+  padding: 12px 18px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  font-size: 14px;
+  letter-spacing: 0.4px;
+}
+
+.player.white {
+  color: #2e2e2e;
+  font-weight: 600;
+}
+
+.player.black {
+  color: #444;
+  font-weight: 600;
+}
+
+/* =============================== */
+/* CONTROLS PANEL */
+/* =============================== */
+.controls-container {
+  width: 260px;
+  background: linear-gradient(
+    to bottom,
+    #ffffff,
+    #f1f5ec
+  );
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.controls-container h3 {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2f3b2f;
+}
+
+/* =============================== */
+/* TAB BUTTONS */
+/* =============================== */
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tab-buttons button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #b5c3a8;
+  background: #f3f7ee;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #2f3b2f;
+}
+
+.tab-buttons button:hover {
+  background: #e3eadb;
+}
+
+.tab-buttons button:focus {
+  background: #7a9b57;
+  color: white;
+  border-color: #7a9b57;
+}
+
+/* =============================== */
+/* MOVES / HISTORY LIST */
+/* =============================== */
+.move-list {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid #cfd9c3;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2e2e2e;
+}
+
+/* Scrollbar */
+.move-list::-webkit-scrollbar {
+  width: 6px;
+}
+.move-list::-webkit-scrollbar-thumb {
+  background: #b6c2a5;
+  border-radius: 4px;
+}
+
+/* Move row */
+.move-list div {
+  padding: 6px 8px;
+  border-bottom: 1px solid #e2e8db;
+  transition: background 0.15s ease;
+}
+
+.move-list div:last-child {
+  border-bottom: none;
+}
+
+.move-list div:hover {
+  background: #eef3e9;
+}
+
+/* Empty state */
+.move-list p {
+  text-align: center;
+  color: #7a7a7a;
+  font-style: italic;
+  margin: 10px 0;
+}
+
+/* =============================== */
+/* MAIN BUTTONS */
+/* =============================== */
+.control-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.control-btn.primary {
+  background: linear-gradient(to right, #7a9b57, #6a8f4e);
+}
+
+.control-btn.secondary {
+  background: linear-gradient(to right, #8fb0c9, #6f98b8);
+}
+
+.control-btn.danger {
+  background: linear-gradient(to right, #e25555, #c93b3b);
+}
+
+.control-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+/* =============================== */
+/* BACK BUTTON */
+/* =============================== */
+.back-btn {
+  width: 100%;
+  padding: 9px;
+  background: #ffffff;
+  border: 1px solid #b5c3a8;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s ease;
+  color: #2f3b2f;
+}
+
+.back-btn:hover {
+  background: #edf3e6;
+}
